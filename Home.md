@@ -2,6 +2,8 @@
 
 Welcome to the Friday Night Funkin' Left Sides wiki!
 
-Okay so, this is just a page dedicated to common questions about this funny mod.
+All things in here are based on V2 stuff so if you don't want spoilers, leave this wiki
 
-Okay, here's the funny.
+# Also Worth Noting
+
+There is a bunch of lore shit in here
