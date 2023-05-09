@@ -1,7 +1,13 @@
-# Friday Night Funkin' Left Sides Custom DLC Makin' Wiki
+# Friday Night Funkin' Left Sides Wiki
 
-This guide is a complete guide to Lua scripts/Hscripts/Custom menus and more for your own DLC pack makin'!
+## Custom DLC Making
+Refer to pages titled '*CDLM*'
+Or go here:
+https://youtube.com/playlist?list=PLdbs4oebY0a603NxPtzv7kgUn7QPoVOPP
 
-If I like your DLC (like a lot..) It will enter the DLC Hall Of Fame in the credits menu! (I'll also let you know when it has entered lol.)
+## Left Sides DLC Website.
 
-Anyways, lets get to it! 
+This website has...just came to me as an idea so far.
+Please stand by.
+
+(Basically, official and custom DLC approved by me will be on that site, a safe place for Left Sides fans to explore fan made content)
