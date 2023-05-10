@@ -53,9 +53,29 @@ In your DLC's `data/[songname]` folder make a `events` folder for events. Or a `
 Like so, you put in scripts as if you're putting them in a `custom_events`/`custom_notetypes` folder
 (Events need .txt files too)
 
+## Editing Existing Menus With Hscript
+in your DLC's `states` folder, make a new folder called what state you want to edit. (ex: If I want to edit the main menu, I would need to make a folder called `MainMenuState`).
+
+Lua IS supported with this, you just need to set up EVERY function for it.
+(I'll probably make a lua support hscript one day)
+
 # Meta Files
+Meta files are JSON files that manipulate the game into doing certain stuff.
+
+~ [Template Meta File](https://raw.githubusercontent.com/PurpleInsomnia/LeftSidesAPIShit/main/WIKI/templateMetaFile) ~
+
+## Meta Variables
+- _**wardrobeEnabled**_: Decides wether the song can use the skin selected by the player in the wardrobe. (ex: Tutorial has this value set to false, because some Tess skins have *no* singing animations)
+- _**loadingDirectory**_: A string value used for where to look for loading screens and tips. (ex: If I want to use a loading screen at `mods/[DLC]/images/loading/coolName/loadingScreen.png`, I would do `"loadingDirectory": "coolName"`)
+- _**pauseMusic**_: The pause music by string. Default is set to "breakfast".
+- _**strumSkins**_: Sets custom note skins for different characters. must be the image name. (ex: `"dad": "NOTE_Assets"`)
 
 # Song Lists
+
+## Custom Song List For "The Monster's Lair"
+Copy the file `assets/data/MonsterLairLists.json` into your DLC's `data` folder.
+
+`listNames` is the section's name. `lists` is the list of songs within a section.
 
 # Custom Menus, Sub Menus, Game Overs and more
 
