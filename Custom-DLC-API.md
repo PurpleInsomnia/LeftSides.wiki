@@ -80,6 +80,20 @@ Copy the file `assets/data/MonsterLairLists.json` into your DLC's `data` folder.
 
 # Custom Menus, Sub Menus, Game Overs and more
 
+## Creating A Menu
+Different menus can be hot wired to custom menus.
+
+Here are the main ones:
+- `main-menu` (MainMenuState)
+- `story-menu` (StoryMenuState)
+- `freeplay` (FunnyFreeplayState)
+
+To make a custom menu, make a new hscript file in your DLC's `states` folder. (ex: `mods/[DLC]/states/main-menu.hxs`)
+
+## Switching To Custom Menus
+
+To switch to a custom menu, call this: `MusicBeatState.switchState(new CustomState(Paths.getModFile("states/[PATH].hxs")));`
+
 # Custom Soundtracks
 
 # Custom UI
