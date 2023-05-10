@@ -134,7 +134,6 @@ How to import custom ratings
 
 Place the folder's name in the text file.
 # Custom Soundtracks
-## Creating Albums With Covers
 In your DLC's `data` folder, make a new file called `soundtrack.txt`.
 
 Albums are formatted like this: `FOLDERNAME|ALBUMNAME`
