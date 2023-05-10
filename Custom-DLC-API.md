@@ -126,5 +126,21 @@ If I want to load a bar that's in `mods/[DLC]/images/cinematicBars/mycoolbar.png
 
 I will put this in the text file: `mycoolbar`
 ## Custom Rating Packs
+In your DLC's `data` folder, make a new file called `ratingList.txt`.
 
+How to import custom ratings
+1. Place all rating images into a folder, (+ Pixel Variants if they exist).
+2. Place the folder in `mods/[DLC]/images/ratingPacks`
+
+Place the folder's name in the text file.
 # Custom Soundtracks
+## Creating Albums With Covers
+In your DLC's `data` folder, make a new file called `soundtrack.txt`.
+
+Albums are formatted like this: `FOLDERNAME|ALBUMNAME`
+
+In your DLC's `images` folder make a new folder in `soundtrack` that is titled your folder name.
+
+There, you can place and album cover, bg image and tracks list in that folder.
+
+[EXAMPLE OF WHAT TO PUT IN THE FOLDER](https://github.com/PurpleInsomnia/LeftSides/tree/main/assets/preload/images/soundtrack/LeftSides)
