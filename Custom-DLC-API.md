@@ -94,6 +94,22 @@ To make a custom menu, make a new hscript file in your DLC's `states` folder. (e
 
 To switch to a custom menu, call this: `MusicBeatState.switchState(new CustomState(Paths.getModFile("states/[PATH].hxs")));`
 
+## Opening Custom Sub Menus
+
+To open a custom substate, call this: `openSubState(new CustomSubState("script"));`
+
+## Custom Game Overs
+
+To set a custom game over screen, go to any song exclusive script.
+(For Lua): `setProperty("gameoverscript", [NAME]);`
+(For Hscript): `lePlayState.gameoverscript = [NAME];`
+
+Then make a file at `mods/[DLC]/gameover/[NAME].lua` (or .hscript, whatever you're comfortable with.)
+
+[Template Game Over (LUA)](https://raw.githubusercontent.com/PurpleInsomnia/LeftSidesAPIShit/main/WIKI/templateGameOverLua)
+
+[Template Game Over (HSCRIPT)](https://raw.githubusercontent.com/PurpleInsomnia/LeftSidesAPIShit/main/WIKI/templateGameOverHscript)
+
 # Custom Soundtracks
 
 # Custom UI
