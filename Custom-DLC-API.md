@@ -110,6 +110,21 @@ Then make a file at `mods/[DLC]/gameover/[NAME].lua` (or .hscript, whatever you'
 
 [Template Game Over (HSCRIPT)](https://raw.githubusercontent.com/PurpleInsomnia/LeftSidesAPIShit/main/WIKI/templateGameOverHscript)
 
-# Custom Soundtracks
-
 # Custom UI
+## Custom Strum Skins
+In your DLC's `data` folder, make a new file called `skinList.txt`.
+
+For every line, you put down very specific data formatted like this: `name|path|splashPath`
+So, if I have files called `funkinNOTE_Assets` and `funkinNoteSplashes`, I will need to add this to the text file.
+(The name is for the strum skin's name in the customize menu)
+
+`Funkin Notes|funkinNOTE_Assets|funkinNoteSplashes`
+## Custom Cinematic Bars
+In your DLC's `data` folder, make a new file called `barList.txt`.
+
+If I want to load a bar that's in `mods/[DLC]/images/cinematicBars/mycoolbar.png`
+
+I will put this in the text file: `mycoolbar`
+## Custom Rating Packs
+
+# Custom Soundtracks
