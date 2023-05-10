@@ -64,6 +64,7 @@ Meta files are JSON files that manipulate the game into doing certain stuff.
 
 ~ [Template Meta File](https://raw.githubusercontent.com/PurpleInsomnia/LeftSidesAPIShit/main/WIKI/templateMetaFile) ~
 
+
 ## Meta Variables
 - _**wardrobeEnabled**_: Decides wether the song can use the skin selected by the player in the wardrobe. (ex: Tutorial has this value set to false, because some Tess skins have *no* singing animations)
 - _**loadingDirectory**_: A string value used for where to look for loading screens and tips. (ex: If I want to use a loading screen at `mods/[DLC]/images/loading/coolName/loadingScreen.png`, I would do `"loadingDirectory": "coolName"`)
