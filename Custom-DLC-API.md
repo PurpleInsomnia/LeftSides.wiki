@@ -34,8 +34,24 @@ To make this file, simply open your DLC folder, and make a new file called `isAs
 You do not need to put anything in this file.
 
 # Scripting
+## Creating Scripts
+Scripts fall into 4 main categories, all 4 support Lua _and_ Hscript:
+- _**GLOBAL SCRIPTS**_: All global scripts are placed in your DLC pack's `scripts` folder. (ex: `mods/[DLC]/scripts/test.lua`)
+- _**SONG EXCLUSIVE SCRIPTS**_: Scripts that are exclusive to a song. Placed in your DLC's `data/[songname]` folder (ex: `mods/[DLC]/data/test/test.hxs`)
+- _**NOTE SKIN SCRIPTS**_: Scripts that are used for loading note types. Placed in your DLC's `custom_notetypes` folder (ex: `mods/[DLC]/custom_notetypes/mynote.lua`)
+- _**EVENT SCRIPTS**_: Scripts that are used for events. Placed in your DLC's `custom_events` folder. All events in the 'custom_events' folder must have an accompanying .txt file. (ex: `mods/[DLC]/custom_events/test.hxs` & `mods/[DLC]/custom_events/test.txt`)
+## Defining a script to be ENCORE exclusive.
+Sometimes, you just want a song exclusive script to be on in Encore Mode. To do this, go to any script in your `data/[songname]` folder and add `-encore` to the name.
+## Character Lua Scripts
+Character lua scripts are found by putting them in your DLC's `characters` or `characters/encore` folder. (ex: `mods/[DLC]/characters/bf.lua`)
+
 
 # Scripting (ADVANCED)
+## Song Exclusive Events + Notes
+In your DLC's `data/[songname]` folder make a `events` folder for events. Or a `notes` folder for notes.
+
+Like so, you put in scripts as if you're putting them in a `custom_events`/`custom_notetypes` folder
+(Events need .txt files too)
 
 # Meta Files
 
