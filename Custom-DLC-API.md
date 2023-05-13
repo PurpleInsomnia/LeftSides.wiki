@@ -69,7 +69,8 @@ Meta files are JSON files that manipulate the game into doing certain stuff.
 - _**wardrobeEnabled**_: Decides wether the song can use the skin selected by the player in the wardrobe. (ex: Tutorial has this value set to false, because some Tess skins have *no* singing animations)
 - _**loadingDirectory**_: A string value used for where to look for loading screens and tips. (ex: If I want to use a loading screen at `mods/[DLC]/images/loading/coolName/loadingScreen.png`, I would do `"loadingDirectory": "coolName"`)
 - _**pauseMusic**_: The pause music by string. Default is set to "breakfast".
-- _**strumSkins**_: Sets custom note skins for different characters. must be the image name. (ex: `"dad": "NOTE_Assets"`)
+- _**strumSkins (V4.5+)**_: Sets custom note skins for different characters. must be the image name. (ex: `"dad": "NOTE_Assets"`)
+- _**ratingPack (V4.5+)**_: Sets the rating skins. The string MUST be a folder in `images/ratingPacks`.
 
 # Song Lists
 
