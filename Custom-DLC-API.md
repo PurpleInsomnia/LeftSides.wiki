@@ -56,9 +56,6 @@ Like so, you put in scripts as if you're putting them in a `custom_events`/`cust
 ## Editing Existing Menus With Hscript
 in your DLC's `states` folder, make a new folder called what state you want to edit. (ex: If I want to edit the main menu, I would need to make a folder called `MainMenuState`).
 
-Lua IS supported with this, you just need to set up EVERY function for it.
-(I'll probably make a lua support hscript one day)
-
 # Meta Files
 Meta files are JSON files that manipulate the game into doing certain stuff.
 
