@@ -102,7 +102,7 @@ To set a custom game over screen, go to any song exclusive script.
 (For Lua): `setProperty("gameoverscript", [NAME]);`
 (For Hscript): `lePlayState.gameoverscript = [NAME];`
 
-Then make a file at `mods/[DLC]/gameover/[NAME].lua` (or .hscript, whatever you're comfortable with.)
+Then make a file at `mods/[DLC]/gameover/[NAME].lua` (or .hxs, whatever you're comfortable with.)
 
 [Template Game Over (LUA)](https://raw.githubusercontent.com/PurpleInsomnia/LeftSidesAPIShit/main/WIKI/templateGameOverLua)
 
