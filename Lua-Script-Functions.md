@@ -1,4 +1,27 @@
 # Shaders
+## addShader(type:String, arg:String, name:String)
+Adds a new shader to the game.
+`type` - How the shader will be used.
+[SHADER TYPES]: `camera` (Applies to a camera), `dynamic/sprite/text/dy` (Whichever one you use out of these four is applied to an object.)
+
+`arg` - An argument for the complier based on the shader type.
+[CAMERA ARGUMENTS]: `game/hud/other` (The camera to be applied to.)
+[OBJECT ARGUMENTS]: The argument is going to be the object's variable name/lua sprite tag. (EX: If I want to apply a shader to the player, I would just use `boyfriend` as my argument, as that's the player sprite's variable name.)
+
+`name` - The kind of shader to use.
+[SHADER NAMES]: `crt, grain, tiltshift, tv, vcr, pixelate`
+
+EX for a VCR Effect: `addShader("camera", "game", "vcr")`
+
+## setTVZoom(zoom:Float, pos:Int)
+[ONLY USED FOR THE `tv` typed shader]
+`zoom` - The zoom to set to.
+
+`pos` - The position of the TV shader in the array. (EX: If the first shader in my added shader list is a TV shader, I would make this value `0`)
+
+## removeShader(pos:Int)
+`pos` - The position of the shader in the array. (EX: If I want to remove the first shader in my added shader list, I would make this value `0`)
+
 # System
 ## error(message:String, title:String)
 Shows an error box with a message displaying.
