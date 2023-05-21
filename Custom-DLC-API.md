@@ -132,12 +132,5 @@ How to import custom ratings
 
 Place the folder's name in the text file.
 # Custom Soundtracks
-In your DLC's `data` folder, make a new file called `soundtrack.txt`.
-
-Albums are formatted like this: `FOLDERNAME|ALBUMNAME`
-
-In your DLC's `images` folder make a new folder in `soundtrack` that is titled your folder name.
-
-There, you can place and album cover, bg image and tracks list in that folder.
-
-[EXAMPLE OF WHAT TO PUT IN THE FOLDER](https://github.com/PurpleInsomnia/LeftSides/tree/main/assets/preload/images/soundtrack/LeftSides)
+COME BACK WHEN 4.5 RELEASES ON JUNE 10th!!!
+The ENTIRE soundtrack system has been reworked.
