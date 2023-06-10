@@ -66,8 +66,8 @@ Meta files are JSON files that manipulate the game into doing certain stuff.
 - _**wardrobeEnabled**_: Decides wether the song can use the skin selected by the player in the wardrobe. (ex: Tutorial has this value set to false, because some Tess skins have *no* singing animations)
 - _**loadingDirectory**_: A string value used for where to look for loading screens and tips. (ex: If I want to use a loading screen at `mods/[DLC]/images/loading/coolName/loadingScreen.png`, I would do `"loadingDirectory": "coolName"`)
 - _**pauseMusic**_: The pause music by string. Default is set to "breakfast".
-- _**strumSkins (V4.5+)**_: Sets custom note skins for different characters. must be the image name. (ex: `"dad": "NOTE_Assets"`)
-- _**ratingPack (V4.5+)**_: Sets the rating skins. The string MUST be a folder in `images/ratingPacks`.
+- _**strumSkins**_: Sets custom note skins for different characters. must be the image name. (ex: `"dad": "NOTE_Assets"`)
+- _**ratingPack**_: Sets the rating skins. The string MUST be a folder in `images/ratingPacks`.
 
 # Song Lists
 
@@ -132,5 +132,10 @@ How to import custom ratings
 
 Place the folder's name in the text file.
 # Custom Soundtracks
-COME BACK WHEN 4.5 RELEASES ON JUNE 10th!!!
-The ENTIRE soundtrack system has been reworked.
+
+In your DLC's `soundtracks` folder, make a new folder, and call it whatever you want. (Remember that the game sorts DLC soundtracks by name)
+In here put your `data.json` file and your `cover.png` file in here.
+
+The cover **must** be 250 x 250 px.
+
+[Template Soundtrack Data](https://raw.githubusercontent.com/PurpleInsomnia/LeftSidesAPIShit/main/WIKI/sountrackTemplate)
