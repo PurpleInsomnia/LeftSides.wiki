@@ -139,3 +139,15 @@ In here put your `data.json` file and your `cover.png` file in here.
 The cover **must** be 250 x 250 px.
 
 [Template Soundtrack Data](https://raw.githubusercontent.com/PurpleInsomnia/LeftSidesAPIShit/main/WIKI/sountrackTemplate)
+
+# Custom Trophies
+
+In your DLC's `trophies` folder, make a new file called `data.json`
+
+- `sectionName`: What the name of the section in the trophies menu should be.
+- `trophies`: An array that controls which trophies are in the DLC.
+
+[TEMPLATE TROPHIES DATA](https://raw.githubusercontent.com/PurpleInsomnia/LeftSidesAPIShit/main/WIKI/templateTrophyData.json)
+
+In your DLC's `images/achievements` folder, make a 150 x 150px icon titled `cover.png` this is the display icon for the trophy menu.
+You also put a trophy's icon in this folder, too.
