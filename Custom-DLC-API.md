@@ -68,6 +68,7 @@ Meta files are JSON files that manipulate the game into doing certain stuff.
 - _**pauseMusic**_: The pause music by string. Default is set to "breakfast".
 - _**strumSkins**_: Sets custom note skins for different characters. must be the image name. (ex: `"dad": "NOTE_Assets"`)
 - _**ratingPack**_: Sets the rating skins. The string MUST be a folder in `images/ratingPacks`.
+- _**songInfoType**_: Can either be `default` or `custom`. (Custom song info's MUST be stored in "images/songInfo")
 
 # Song Lists
 
@@ -151,3 +152,14 @@ In your DLC's `trophies` folder, make a new file called `data.json`
 
 In your DLC's `images/achievements` folder, make a 150 x 150px icon titled `cover.png` this is the display icon for the trophy menu.
 You also put a trophy's icon in this folder, too.
+
+# Animated dialogue portraits.
+
+In your DLC's `dialogue/ports/[CHARACTER]` folder, make your portrait image. Each frame needs to be on the *same* image. (NO XML FILES AND NO SPACE INBETWEEN FRAMES!!)
+
+Then, make a .json file with the same name. (ex: `dialogue/ports/[CHARACTER]/default.png` and `dialogue/ports/[CHARACTER]/default.json`)
+
+For how to use the .json file:
+- `dimensions`: An array that sets the width and height for each frame. (note: if frame 2 is bigger than frame 1, the game will crash, so keep all your frames the same size please.). (ex: `"dimensions": [409, 245]`)
+- `fps`: How many frames per second the animation play at. (ex: `"fps": 24`)
+- `loops`: Sets whether the animation loops or not. (ex: `"loops": true`)
