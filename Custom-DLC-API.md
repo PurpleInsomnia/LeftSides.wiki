@@ -163,3 +163,5 @@ For how to use the .json file:
 - `dimensions`: An array that sets the width and height for each frame. (note: if frame 2 is bigger than frame 1, the game will crash, so keep all your frames the same size please.). (ex: `"dimensions": [409, 245]`)
 - `fps`: How many frames per second the animation play at. (ex: `"fps": 24`)
 - `loops`: Sets whether the animation loops or not. (ex: `"loops": true`)
+
+If you want to use XML files instead, remove the `dimensions` field entirely. The xml file should ONLY contain one animation. And should be called `animation` in the XML file.
